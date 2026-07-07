@@ -10,7 +10,12 @@ processed_data/
 outputs/
 output/
 results/
-
+Relevant_Literature/
+Clover_Outputs/
+Clover_Outputs_5.12.261/
+Outputs/
+Outputs/
+Victor's_Data_Folder/
 # Large datasets
 *.dat
 *.csv
